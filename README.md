@@ -23,7 +23,7 @@ Choose **Enhance a word deck**, upload an Anki package and click **Build enhance
 
 Under **Add pictures (optional)**, select PNG, JPEG or WebP files. Name a file after a headword for automatic matching, or choose its note in the dropdown. Check the sense when several notes share a word. The picture is embedded on both faces.
 
-Each source note produces a vocabulary card with a cleaned English cue, German form, IPA, usage guidance and at least two bilingual examples. Embedded recordings and local images are carried over. The model generates the language content, including sense corrections and fixed expressions. Review its output for accuracy. Grammar through the selected level is drawn from the A1–B1 bank. Higher levels also receive a generated set of 24 target-level exercises, with provisional level assignments. Completed responses are cached under `~/.german-vocabulary` on the generation PC so the same build can resume. Download the finished package and import it into Anki.
+Each source note produces a vocabulary card with a cleaned English cue, German form, IPA, usage guidance and at least two bilingual examples. Embedded recordings and local images are carried over. The model generates the language content, including sense corrections and fixed expressions. Review its output for accuracy. Grammar through the selected level is drawn from the A1–B2 bank, including 24 fixed B2 exercises. C1 and C2 also receive a generated set of 24 target-level exercises, with provisional level assignments. Completed responses are cached under `~/.german-vocabulary` on the generation PC so the same build can resume. Download the finished package and import it into Anki.
 
 ### Word lists and manual field mapping
 

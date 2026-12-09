@@ -61,3 +61,13 @@ class EnhanceTests(unittest.TestCase):
         rows = read_deck(out, raw=True)
         note = next(group[0][1] for group in rows.values() if "Image" in group[0][1])
         self.assertIn(name, note["Image"])
+
+    def test_b2_grammar_bank(self):
+        import genanki
+        from app import add_grammar
+        deck = genanki.Deck(1001, "Grammar test")
+        add_grammar(deck, through="B2")
+        cards = [n for n in deck.notes if "B2" in n.tags]
+        self.assertEqual(len(cards), 24)
+        self.assertEqual(len({n.guid for n in cards}), 24)
+        self.assertTrue(all(all(n.fields) for n in cards))
