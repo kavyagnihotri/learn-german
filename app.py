@@ -110,6 +110,39 @@ def add_grammar(deck, through="B1"):
             tags=[level, "Grammar::" + topic.replace(" ", "_")]))
 
 
+    if through >= "B1":
+        add_grammar_examples(deck)
+
+
+def add_grammar_examples(deck):
+    import genanki
+    model = genanki.Model(1947851471, "German grammar examples",
+        fields=[{"name": name} for name in ("Pattern", "German", "English", "Explanation")],
+        templates=[{"name": "Example", "qfmt": "<b>{{Pattern}}</b><p>{{German}}</p>",
+                    "afmt": "{{FrontSide}}<hr id=answer>{{English}}<p>{{Explanation}}</p>"}])
+    source = Path(__file__).with_name("grammar_examples.txt")
+    for line in source.read_text(encoding="utf-8").splitlines():
+        pattern, german, english, explanation = line.split("|")
+        deck.add_note(genanki.Note(model=model, guid=genanki.guid_for("grammar-example", pattern),
+            fields=[html.escape(v) for v in (pattern, german, english, explanation)],
+            tags=["B1", "Grammar::Examples"]))
+
+
+def add_b1_examples(deck):
+    import genanki
+    add_grammar_examples(deck)
+    model = genanki.Model(1947851472, "German everyday examples",
+        fields=[{"name": name} for name in ("Topic", "Situation", "German", "English")],
+        templates=[{"name": "Example", "qfmt": "<b>{{Situation}}</b><p>{{German}}</p>",
+                    "afmt": "{{FrontSide}}<hr id=answer>{{English}}"}])
+    source = Path(__file__).with_name("b1_topic_examples.txt")
+    for line in source.read_text(encoding="utf-8").splitlines():
+        topic, situation, german, english = line.split("|")
+        deck.add_note(genanki.Note(model=model, guid=genanki.guid_for("b1-topic", topic, situation),
+            fields=[html.escape(v) for v in (topic, situation, german, english)],
+            tags=["B1", "Examples::" + topic.replace(" ", "_")]))
+
+
 def export(entries, images, include_grammar=False):
     import genanki
     front = "<h2>{{English}}</h2>{{Image}}<p>{{EnglishIPA}}</p>{{EnglishExample}}"

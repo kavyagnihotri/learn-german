@@ -16,7 +16,7 @@ from google.protobuf.descriptor_pb2 import FileDescriptorProto, FieldDescriptorP
 from google.protobuf.descriptor_pool import DescriptorPool
 from google.protobuf.message_factory import GetMessageClass
 
-from app import add_grammar, read_deck, save_completed_deck
+from app import add_b1_examples, add_grammar, read_deck, save_completed_deck
 
 LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
 KEYS = ("English", "German", "Forms", "Usage", "EnglishIPA", "GermanIPA")
@@ -106,7 +106,7 @@ def model_for_vocab():
 
 def valid_text(value):
     return isinstance(value, str) and bool(value.strip()) and not re.search(
-        r"[\u0600-\u06ff\u0400-\u052f\u4e00-\u9fff]", value)
+        r"[\u0900-\u097f\u0600-\u06ff\u0400-\u052f\u4e00-\u9fff]", value)
 
 
 class CardIllustrator:
@@ -173,7 +173,10 @@ def enhance(data, groups, level, model, progress, cache_path, attached=None, aut
         if auto_pictures:
             illustrator = CardIllustrator()
             cache.execute("create table if not exists pictures(key text primary key, jpeg blob not null)")
-        add_grammar(deck, through=level)
+        if level == "B1":
+            add_b1_examples(deck)
+        else:
+            add_grammar(deck, through=level)
         if level in ("C1", "C2"):
             prompt = (f"Create 24 distinct German grammar exercises appropriate for CEFR {level}. "
                       "Return JSON with Cards array. Each object has Topic, Prompt (one concrete "
