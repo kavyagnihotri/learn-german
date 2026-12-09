@@ -11,6 +11,22 @@ ollama pull qwen2.5:14b
 
 Keep Ollama running locally. If its desktop app is closed, start it or run `ollama serve`. The app uses localhost port 11434. You can enter another installed Ollama model in the web interface.
 
+## Project folders
+
+Keep starting Anki packages in `data/`. Every successful app build writes a uniquely named package in `enhanced_decks/` beside the app on the generation computer. The download button provides an additional copy.
+
+### Build from a base deck
+
+Choose **Enhance a word deck**, upload an Anki package and click **Build enhanced deck**. The app suggests the level from the filename and defaults to B1. The source fields, including German-only or bilingual notes, are passed to your local Ollama model. In the expander you can exclude unrelated note types or change the model. Include only vocabulary notes for enrichment.
+
+**Automatically illustrate vocabulary** is enabled by default. On the RTX PC, install CUDA-enabled PyTorch into the same virtual environment using the [PyTorch installer](https://pytorch.org/get-started/locally/), then run `python -m pip install -r requirements-images.txt` with that environment active. Verify with `python -c "import torch; print(torch.cuda.is_available())"` (expected: True). The first illustrated build downloads [SDXL Turbo](https://huggingface.co/stabilityai/sdxl-turbo). Ollama selects concrete senses and describes a scene. The image model renders locally and the app embeds the JPEG on both faces. Existing pictures take precedence, abstract items can be skipped, and completed pictures are cached for retries. Disable the checkbox for text-only generation with source media.
+
+Under **Add pictures (optional)**, select PNG, JPEG or WebP files. Name a file after a headword for automatic matching, or choose its note in the dropdown. Check the sense when several notes share a word. The picture is embedded on both faces.
+
+Each source note produces a vocabulary card with a cleaned English cue, German form, IPA, usage guidance and at least two bilingual examples. Embedded recordings and local images are carried over. The model generates the language content, including sense corrections and fixed expressions. Review its output for accuracy. Grammar through the selected level is drawn from the A1–B1 bank. Higher levels also receive a generated set of 24 target-level exercises, with provisional level assignments. Completed responses are cached under `~/.german-vocabulary` on the generation PC so the same build can resume. Download the finished package and import it into Anki.
+
+### Word lists and manual field mapping
+
 Paste one English word or phrase per line, upload a UTF-8 text file, or upload an Anki package and choose the field with the English vocabulary. For pictures, upload matching image files such as `apple.jpg` for “apple”. For an Anki package, select one note type and preview its text fields. Choose the English headword, then map other fields to German, IPA, examples, or verb labels. Choose FrontNotes or BackNotes to display extra text under its original label, or Skip to omit it. Mapped values take priority over generated text. Each source note with a headword produces a separate card. Embedded media and HTML formatting are omitted during text import. Upload pictures separately.
 
 Click **Generate deck**, then download the package. Each card prompts in English and displays the German translation on the back. Both faces include IPA, a matching example sentence, and any supplied picture. Pronunciation is written IPA. Review the generated articles, verb labels, IPA and examples in Anki's browser.
@@ -18,3 +34,11 @@ Click **Generate deck**, then download the package. Each card prompts in English
 Copy the downloaded .apkg to your Mac and open it with Anki, or choose **File → Import** in Anki. Only the generation PC needs Python and Ollama.
 
 Run the tests with the virtual environment's Python using `python -m unittest test_app`.
+
+## Grammar coverage
+
+The **Include A1, A2 and B1 grammar practice** checkbox adds the grammar bank to your vocabulary export. You can import the grammar preview package on its own. Both exports use the German B1 deck and stable grammar note IDs. Filter by A1, A2 or B1 and the Grammar topic tags.
+
+The learning target is Goethe-Zertifikat B1 within the CEFR, with A1 and A2 grammar review. The CEFR describes communicative abilities. For German structures, consult the [Goethe A1 grammar inventory](https://www.goethe.de/pro/relaunch/prf/tr/Pruefungsziele_Testbeschreibung_A1_SD1.pdf), [Goethe A2 course outline](https://lernplattform.goethe.de/pluginfile.php/5484918/mod_resource/content/4/V3_DT_online_A2-Inhalt_1-18_gesamt_de_FINAL.pdf) and [Goethe B1 course outline](https://lernen.goethe.de/deutschonline/B1/PDF/DT_online_B1-Inhalt_1-18.pdf). The Council of Europe also lists *Profile deutsch* among its [German-specific reference descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/reference-level-descriptions-rlds-developed-so-far).
+
+The original 106 cards follow a [vhs course sequence](https://www.vhs-lernportal.de/wws/anleitungen-und-handreichungen.php). The Goethe cross-check adds A1 formulaic requests, A2 agreement and clause practice, and B1 noun formation, declension and clause linking. Tags indicate suggested study stages. A complete item-by-item audit against all three Goethe inventories is pending. Goethe course outlines describe taught material. The [exam objectives](https://www.goethe.de/de/spr/prf.html) describe the skills assessed.

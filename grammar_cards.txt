@@ -1,0 +1,118 @@
+# Level | Topic | Prompt | Answer | Explanation
+A1|Present|Heute ___ ich in Berlin. (wohnen)|Heute wohne ich in Berlin.|The ich form usually ends in -e.
+A1|Present|Conjugate sein for ich, du, er, wir, ihr, sie.|bin, bist, ist, sind, seid, sind|The subject determines the finite form. Formal Sie takes sind.
+A1|Present|Du ___ Zeit. (haben)|Du hast Zeit.|Compare ich habe, er hat, wir haben.
+A1|Present|Du ___ gut Deutsch. (sprechen)|Du sprichst gut Deutsch.|Some strong verbs change their vowel in du and er/sie/es forms.
+A1|Questions|Ask about the destination: Sie fahren nach Bonn.|Wohin fahren Sie?|The question word comes before the finite verb.
+A1|Questions|Turn into a yes/no question: Du kommst morgen.|Kommst du morgen?|The finite verb opens the question.
+A1|Word order|Start with Am nächsten Montag: Ich arbeite zu Hause.|Am nächsten Montag arbeite ich zu Hause.|The entire time phrase occupies position one. The finite verb occupies position two.
+A1|Pronouns|Replace die Tasche: Die Tasche ist neu.|Sie ist neu.|Pronoun gender follows the German noun, including for objects.
+A1|Address|Address a customer formally: Wie geht es ___? Ist das ___ Tasche?|Wie geht es Ihnen? Ist das Ihre Tasche?|Formal address uses capitalized Ihnen and Ihr-.
+A1|Possession|Change to ihr (you all): Das ist unser Haus und unsere Wohnung.|Das ist euer Haus und eure Wohnung.|The possessive stem identifies the owner. The ending follows the possessed noun.
+A1|Articles|Introduce a chair, then refer to it again: Da steht ___ Stuhl. ___ Stuhl ist frei.|Da steht ein Stuhl. Der Stuhl ist frei.|First mention commonly takes ein-. An identifiable object takes the definite article.
+A1|Accusative|Ich brauche ___ Stift. (ein)|Ich brauche einen Stift.|Masculine ein becomes einen for the direct object. Der becomes den.
+A1|Negation|Negate: Ich habe ein Auto. Then negate: Das Auto ist teuer.|Ich habe kein Auto. Das Auto ist nicht teuer.|Kein negates the indefinite noun phrase. Nicht negates the adjective.
+A1|Plural|Give the indefinite plural: Hier steht ein Tisch.|Hier stehen Tische.|The indefinite plural has no ein. The verb agrees with the plural.
+A1|Demonstratives|Which coat? ___ Mantel? — Ja, ___ hier. (welch-, dies-)|Welcher Mantel? — Ja, dieser hier.|Welch- and dies- carry the masculine nominative ending -er.
+A1|Demonstratives|Replace diese Schuhe with a short pointing pronoun: Diese Schuhe sind schön.|Die sind schön.|Stressed der/die/das can point to something already identified.
+A1|Adjectives|Die Jacken sind schön___. Supply an ending if needed.|Die Jacken sind schön.|After sein the predicate adjective has no agreement ending.
+A1|Compounds|Which article belongs to Haustür and Schlafzimmer?|die Haustür, das Schlafzimmer|The last noun determines gender in noun+noun and verb-stem+noun compounds.
+A1|Separable verbs|Build the sentence: der Kurs / um acht / anfangen.|Der Kurs fängt um acht an.|The conjugated stem and separated prefix form a sentence bracket.
+A1|Time|Complete: ___ Montag, ___ acht Uhr, ___ März.|am Montag, um acht Uhr, im März|Use am with days, um with clock times, im with months.
+A1|Time|Change am Montag to a recurring time expression meaning every Monday.|montags|The lowercase adverb marks repetition. Oft and selten describe frequency.
+A1|Time|Say last month in: Ich war ___ in Bonn.|Ich war letzten Monat in Bonn.|An unintroduced time expression can take accusative.
+A1|Place|Complete: Ich bin ___ Arzt. Ich gehe ___ Arzt. Morgen fahre ich ___ Bonn.|Ich bin beim Arzt. Ich gehe zum Arzt. Morgen fahre ich nach Bonn.|Bei marks location with a person, zu a destination, nach a city.
+A1|Dative|Ich fahre mit ___ Bus und mit ___ Freundin. (der, eine)|Ich fahre mit dem Bus und mit einer Freundin.|Mit governs dative. Masculine der becomes dem and feminine eine becomes einer.
+A1|Dative|Der Mantel gefällt ___ und passt ___. (ich, du)|Der Mantel gefällt mir und passt dir.|Gefallen and passen take a dative complement.
+A1|Commands|Give the instruction kommen for du, ihr and Sie.|Komm! Kommt! Kommen Sie!|Use the du imperative, the ihr verb form, or the formal verb plus Sie.
+A1|Modals|Put the verbs in place: Wir / heute / länger / arbeiten / müssen.|Wir müssen heute länger arbeiten.|The modal is finite. The main verb closes the clause as an infinitive.
+A1|Modals|Express ability, permission, advice, intention and a polite wish with ich + gehen.|Ich kann gehen. Ich darf gehen. Ich soll gehen. Ich will gehen. Ich möchte gehen.|The modal changes the meaning while the infinitive stays the same.
+A1|Past|Gestern ___ ich krank und ___ Fieber. (sein, haben)|Gestern war ich krank und hatte Fieber.|War and hatte are common simple past forms.
+A1|Perfect|Use Perfekt: Sie arbeitet, schreibt und telefoniert.|Sie hat gearbeitet, geschrieben und telefoniert.|Compare weak -t, strong -en and no ge- with -ieren.
+A1|Perfect|Use Perfekt: Wir fahren nach Hause.|Wir sind nach Hause gefahren.|A change of location commonly takes sein.
+A1|Comparison|Complete: gut, ___, am ___.|gut, besser, am besten|Compare regular forms such as klein, kleiner, am kleinsten.
+A1|Ordinals|Write the date in words: am 3. Mai.|am dritten Mai|Dates use ordinal adjectives. After am the ordinal ends in -en.
+A2|Pronouns|Replace den Lehrer: Ich sehe den Lehrer. Then use impersonal man as subject.|Ich sehe ihn. Man sieht ihn.|A masculine accusative pronoun is ihn. Man takes a third-person singular verb.
+A2|Pronouns|Hast du einen Stift? Ja, ich habe ___. Hier ist ___.|Ja, ich habe einen. Hier ist einer.|A stand-alone ein- pronoun carries the case and gender marking.
+A2|Indefinites|Fill in everything, something, nothing: ___ ist fertig. Möchtest du ___ essen? Ich brauche ___.|Alles ist fertig. Möchtest du etwas essen? Ich brauche nichts.|These indefinite pronouns can stand alone.
+A2|Indefinites|___ Teilnehmer bekommt eine Karte. (jed-)|Jeder Teilnehmer bekommt eine Karte.|Jed- takes a singular ending matching the case and gender.
+A2|Two-way prepositions|Complete: Ich stelle die Tasse auf ___ Tisch. Jetzt steht sie auf ___ Tisch.|Ich stelle die Tasse auf den Tisch. Jetzt steht sie auf dem Tisch.|The destination takes accusative. The location takes dative. Compare legen/liegen and setzen/sitzen.
+A2|Time|Ich wohne ___ zwei Jahren hier. Ich bin ___ zwei Jahren umgezogen.|Ich wohne seit zwei Jahren hier. Ich bin vor zwei Jahren umgezogen.|Seit marks an ongoing interval. Vor locates a past event.
+A2|Time|Complete the schedule: ___ Montag bis Freitag, ___ morgen, ___ zwei Wochen (planned duration).|von Montag bis Freitag, ab morgen, für zwei Wochen|Distinguish a range, a starting point and a duration.
+A2|Sequence|Start with Danach: Wir fahren nach Hause.|Danach fahren wir nach Hause.|Sequencing adverbs can occupy the first position, like zuerst, später and schließlich.
+A2|Possession|Rewrite das Fahrrad von Anna using the name first.|Annas Fahrrad|A name normally takes -s to express possession.
+A2|Perfect|Use Perfekt: Ich bringe Brot mit und bezahle die Rechnung.|Ich habe Brot mitgebracht und die Rechnung bezahlt.|Bringen has the mixed participle gebracht. A separable prefix precedes ge-. Inseparable be- suppresses ge-.
+A2|Reflexives|Ich interessiere ___ für Musik. Wir interessieren ___ für Kunst.|Ich interessiere mich für Musik. Wir interessieren uns für Kunst.|The reflexive pronoun refers back to the subject. Für takes accusative.
+A2|Reflexives|Complete with mich or mir: Ich wasche ___. Ich wasche ___ die Hände.|Ich wasche mich. Ich wasche mir die Hände.|With die Hände as the direct object, the affected person is dative.
+A2|Coordination|Join with denn: Ich bleibe zu Hause. Ich bin krank.|Ich bleibe zu Hause, denn ich bin krank.|Denn joins two main clauses. Und, oder, aber and sondern also coordinate.
+A2|Subordination|Join with weil: Ich bleibe zu Hause. Ich bin krank.|Ich bleibe zu Hause, weil ich krank bin.|Weil sends the finite verb to the end of its clause.
+A2|Connectors|Start the second clause with deshalb: Ich bin krank. Ich bleibe zu Hause.|Ich bin krank. Deshalb bleibe ich zu Hause.|Deshalb occupies position one. The finite verb follows.
+A2|Subordination|Begin with wenn: Ich habe Zeit. Dann rufe ich dich an.|Wenn ich Zeit habe, rufe ich dich an.|The initial dependent clause occupies position one of the larger sentence.
+A2|Subordination|Report the information with dass: Der Bus fährt heute später ab.|Ich weiß, dass der Bus heute später abfährt.|In a subordinate clause the separable prefix stays attached to the finite verb.
+A2|Purpose|Join with damit: Ich spreche laut. Alle können mich hören.|Ich spreche laut, damit alle mich hören können.|Damit introduces a purpose. The finite modal follows the infinitive.
+A2|Adjective endings|Supply the endings: der neu___ Mantel, ein neu___ Mantel, einen neu___ Mantel.|der neue Mantel, ein neuer Mantel, einen neuen Mantel|The ending depends on the article, gender and case.
+A2|Possessives|Ich besuche ___ Vater und helfe ___ Mutter. (mein-)|Ich besuche meinen Vater und helfe meiner Mutter.|Besuchen takes accusative and helfen takes dative.
+A2|Demonstratives|Replace diesen Mantel with a pointing pronoun: Ich nehme diesen Mantel.|Ich nehme den.|The masculine accusative demonstrative is den.
+A2|Modals|Translate: You don't have to go. You mustn't go.|Du musst nicht gehen. Du darfst nicht gehen.|Absence of obligation and prohibition use different modal constructions.
+A2|Politeness|Use Konjunktiv II: Ich habe gern einen Tee. Ask politely for the bill with können.|Ich hätte gern einen Tee. Könnten Sie mir die Rechnung bringen?|Hätte gern expresses a wish. Könnten Sie introduces a polite request.
+A2|Advice|Give advice with sollen: Geh früher ins Bett.|Du solltest früher ins Bett gehen.|Sollte expresses a recommendation. Würdest du …? can introduce a polite request.
+A2|Past modals|Use simple past with ich: können, müssen, dürfen, wollen, sollen.|ich konnte, musste, durfte, wollte, sollte|The past modal remains finite and takes a bare infinitive for the main action.
+A2|Objects|Give the object cases: Ich gebe ___ Kind ___ Ball. (das, der)|Ich gebe dem Kind den Ball.|The recipient takes dative and the thing given takes accusative.
+A2|Prepositions|Complete: für ___ Vater, gegen ___ Vorschlag. (mein, der)|für meinen Vater, gegen den Vorschlag|Für and gegen govern accusative.
+A2|Relative clauses|Complete: der Mann, ___ hier wohnt / ___ ich sehe / ___ ich helfe.|der Mann, der hier wohnt / den ich sehe / dem ich helfe|The antecedent gives gender and number. The role inside the relative clause gives case.
+A2|Indirect questions|Embed Wann kommt der Zug? after Wissen Sie, …|Wissen Sie, wann der Zug kommt?|An embedded W-question keeps its question word and ends with the finite verb.
+A2|Passive|Use present passive: Man öffnet die Tür.|Die Tür wird geöffnet.|An action passive uses werden plus the past participle.
+A2|Connectors|Begin the second clause with trotzdem: Es regnet. Wir gehen spazieren.|Es regnet. Trotzdem gehen wir spazieren.|Trotzdem links an unexpected consequence and takes a normal main clause.
+B1|Adjective endings|Complete: mit dem neu___ Chef, mit einer neu___ Kollegin, mit neu___ Mut.|mit dem neuen Chef, mit einer neuen Kollegin, mit neuem Mut|After a marked article the adjective takes -en in dative. Without an article it carries the case signal.
+B1|Adjective patterns|Ich bin stolz ___ mein___ Sohn und zufrieden ___ mein___ Job.|Ich bin stolz auf meinen Sohn und zufrieden mit meinem Job.|Learn the whole frame: stolz auf + accusative, zufrieden mit + dative.
+B1|Adjective patterns|Sie ist ___ Vater ähnlich. (ihr)|Sie ist ihrem Vater ähnlich.|Ähnlich can take a direct dative complement.
+B1|Genitive|Give the genitive: wegen + der Regen / ein Fehler / mein Bruder.|wegen des Regens / eines Fehlers / meines Bruders|Standard written wegen takes genitive. Masculine and neuter singular nouns commonly add -(e)s.
+B1|Genitive|Complete: trotz ___ Kälte, statt ___ Autos. (die, ein)|trotz der Kälte, statt eines Autos|Trotz and statt commonly govern genitive in standard written German.
+B1|Paired connectors|Complete the pairs: entweder …, sowohl …, zwar …|entweder … oder, sowohl … als auch, zwar … aber|These pairs express alternatives, inclusion and qualification.
+B1|Paired connectors|Express neither A nor B, then not only A but also B.|weder A noch B, nicht nur A, sondern auch B|The paired elements should connect parallel parts.
+B1|Infinitives|Use zu: Ich versuche, morgen früh ___ (aufstehen).|Ich versuche, morgen früh aufzustehen.|Zu goes between the separable prefix and the verb stem.
+B1|Infinitives|Use ohne, statt and um with anrufen: He leaves without calling / instead of calling / to call.|Er geht, ohne anzurufen / statt anzurufen / um anzurufen.|These infinitive clauses share an understood subject with the main clause.
+B1|Degree|Intensify the adjective with ziemlich: Das Zimmer ist klein.|Das Zimmer ist ziemlich klein.|A degree particle precedes the expression it modifies.
+B1|Concession|Join using obwohl: Es regnet. Wir gehen spazieren. Start with the rain.|Obwohl es regnet, gehen wir spazieren.|Obwohl introduces a dependent clause. The following main clause starts with its finite verb.
+B1|Cause|Begin with da: Der Bus fällt aus. Wir gehen zu Fuß.|Da der Bus ausfällt, gehen wir zu Fuß.|Causal da places the finite verb at the end of its clause.
+B1|Future|Use Futur I: Wir schicken die Unterlagen morgen.|Wir werden die Unterlagen morgen schicken.|Werden takes a bare infinitive. Present tense plus a time phrase is also common.
+B1|Condition|Use falls: Der Zug hat Verspätung. Ruf mich an.|Falls der Zug Verspätung hat, ruf mich an.|Falls introduces a possible condition.
+B1|Objects|Replace both objects: Ich gebe der Frau das Buch.|Ich gebe es ihr.|With two unstressed object pronouns, accusative normally precedes dative.
+B1|Passive|Use passive with müssen: Man muss den Antrag unterschreiben.|Der Antrag muss unterschrieben werden.|The finite modal precedes a bracket ending in participle plus werden.
+B1|Compounds|Identify the final element and word class: Hochhaus, kinderleicht.|das Haus → noun, leicht → adjective|An adjective plus noun can form a noun. A noun plus adjective can form an adjective.
+B1|Relative clauses|Complete: Alles, ___ du sagst, stimmt.|Alles, was du sagst, stimmt.|Was can introduce a relative clause after alles, etwas or nichts.
+B1|Narrative past|Use Präteritum: Sie arbeitet, fährt und bringt das Paket.|Sie arbeitete, fuhr und brachte das Paket.|Compare weak, strong and mixed past forms.
+B1|Passive|Use simple past passive: Man reparierte den Aufzug.|Der Aufzug wurde repariert.|The finite passive auxiliary in the simple past is wurde.
+B1|Time clauses|Complete: ___ ich zum ersten Mal dort war … / Immer ___ ich dort war …|Als ich zum ersten Mal dort war … / Immer wenn ich dort war …|Als marks a single past situation. Wenn can mark repeated occasions.
+B1|Indirect questions|Embed Ist der Termin frei? after Ich möchte wissen, …|Ich möchte wissen, ob der Termin frei ist.|Ob introduces an indirect yes/no question.
+B1|Lassen|Say that you have someone repair your bicycle, using lassen.|Ich lasse mein Fahrrad reparieren.|Lassen takes the bare infinitive and can express arranging a service.
+B1|Wishes|Complete with Konjunktiv II: Ich ___ gern mehr Zeit, ___ gern am Meer und ___ gern länger bleiben.|Ich hätte gern mehr Zeit, wäre gern am Meer und würde gern länger bleiben.|Use hätte, wäre or würde plus infinitive.
+B1|Time clauses|Use bevor: First I check the form. Then I send it.|Bevor ich das Formular abschicke, prüfe ich es.|The bevor clause names the later event.
+B1|Time clauses|Use während for simultaneous actions: Ich koche. Er liest.|Während ich koche, liest er.|The actions overlap in time.
+B1|Time clauses|Use seitdem: Ich wohne hier. Seit meinem Umzug fahre ich öfter Rad.|Seitdem ich hier wohne, fahre ich öfter Rad.|Seitdem marks a starting point whose effect continues.
+B1|Relative clauses|Complete: Das ist die Stelle, ___ ___ ich mich beworben habe.|Das ist die Stelle, um die ich mich beworben habe.|Sich um etwas bewerben governs um + accusative even inside a relative clause.
+B1|Method|Join with indem: Ich spare Strom. Ich schalte das Licht aus.|Ich spare Strom, indem ich das Licht ausschalte.|Indem explains how the result is achieved.
+B1|Hypotheticals|Complete: Wenn ich die Antwort ___, ___ ich nicht fragen. (wissen, müssen)|Wenn ich die Antwort wüsste, müsste ich nicht fragen.|Konjunktiv II marks an imagined situation.
+B1|Infinitives|Use nicht brauchen: Du musst morgen nicht kommen.|Du brauchst morgen nicht zu kommen.|Nicht brauchen + zu expresses absence of necessity. Nur brauchen + zu expresses a limited requirement.
+B1|Past hypotheticals|Express a past counterfactual: I had no time, so I did not come.|Wenn ich Zeit gehabt hätte, wäre ich gekommen.|Past Konjunktiv II uses hätte or wäre and a participle.
+B1|Past wishes|Begin with Wäre: I wish I had come earlier!|Wäre ich doch früher gekommen!|A counterfactual wish can open with the finite auxiliary.
+B1|Prepositional adverbs|Ask what someone is waiting for, then answer with a pronominal adverb.|Worauf wartest du? Ich warte darauf.|Use wo(r)- and da(r)- for things. For a person ask Auf wen wartest du?
+B1|Word formation|Make freundlich negative and derive an adjective from Erfolg.|unfreundlich, erfolgreich|Prefixes and suffixes change meaning or word class.
+B1|Indefinites|Fill with someone, no one and somewhere: ___ ruft an. ___ antwortet. Das Handy liegt ___.|Jemand ruft an. Niemand antwortet. Das Handy liegt irgendwo.|Irgend- forms express an unspecified person, thing or place.
+B1|Participles|Turn Die Tür ist geschlossen into a noun phrase with die.|die geschlossene Tür|A past participle used before a noun takes an adjective ending.
+B1|Comparison|Join with je … desto: Ich übe mehr. Ich werde sicherer.|Je mehr ich übe, desto sicherer werde ich.|Je introduces a verb-final clause. Desto or umso introduces the second comparative.
+B1|Earlier past|Use nachdem and Plusquamperfekt: First she bought the ticket. Then she boarded.|Nachdem sie die Fahrkarte gekauft hatte, stieg sie ein.|The earlier completed event uses hatte or war plus participle.
+B1|Noun endings|Complete: Ich sehe den Student___. Ich spreche mit den Kind___.|Ich sehe den Studenten. Ich spreche mit den Kindern.|Weak masculine nouns take -(e)n outside nominative singular. Dative plural commonly adds -n.
+B1|Comparison|Complete: so groß ___ du, größer ___ ich.|so groß wie du, größer als ich|Use wie for equality and als for inequality.
+B1|Negation|Deny only the day and correct it: Ich komme am Dienstag. (Mittwoch)|Ich komme nicht am Dienstag, sondern am Mittwoch.|Put nicht before the contrasted element.
+A1|Polite requests|At the counter, ask politely for a receipt using hätte gern.|Ich hätte gern eine Quittung.|Learn hätte gern as a ready-to-use request.
+A2|Change of state|Complete in the Perfekt: Es wird kalt. → Es ___ kalt ___.|Es ist kalt geworden.|Werden meaning become takes sein and the participle geworden.
+A2|Adjective endings|Supply the endings: mein alt___ Handy, kein alt___ Handy, meine alt___ Fotos.|mein altes Handy, kein altes Handy, meine alten Fotos|Possessives and kein follow the ein-word pattern. Compare neuter singular -es with marked plural -en.
+A2|Reported content|Express the same thought without dass: Ich glaube, dass der Bus gleich kommt.|Ich glaube, der Bus kommt gleich.|After ich glaube, the reported statement can follow with main-clause word order.
+A2|Quantifiers|Give the endings: all___ Gäste, viel___ Gäste, einig___ Gäste (nominative plural).|alle Gäste, viele Gäste, einige Gäste|These quantifiers accompany plural nouns and carry endings.
+B1|Diminutives|Add -chen to das Haus. Give the article and plural of the result.|das Häuschen, die Häuschen|The diminutive is neuter, often changes the stem vowel and takes no additional plural ending.
+B1|Nominalized adjectives|Use the adjective neu as a noun: Hast du etwas ___ gehört?|Hast du etwas Neues gehört?|After etwas, the nominalized adjective here takes -es and a capital letter.
+B1|Adjective endings|Complete: wegen des stark___ Windes, trotz einer lang___ Pause.|wegen des starken Windes, trotz einer langen Pause|After these marked genitive articles the adjective ends in -en.
+B1|Consequence|Join using sodass: Der Bus war voll. Wir mussten stehen.|Der Bus war voll, sodass wir stehen mussten.|Sodass introduces the consequence. The finite modal closes the subordinate clause.
+B1|Connectors|Connect the warning using sonst: Beeil dich! Du verpasst den Zug.|Beeil dich, sonst verpasst du den Zug.|Sonst introduces the consequence if the instruction is ignored. The finite verb follows sonst.
+B1|Demonstratives|Express the very same bus: Wir fahren jeden Tag mit ___ Bus. (derselbe)|Wir fahren jeden Tag mit demselben Bus.|The demonstrative marks identity. Mit requires masculine dative here.
