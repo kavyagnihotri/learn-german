@@ -112,6 +112,7 @@ def add_grammar(deck, through="B1", start="A1"):
 
     if through >= "B1":
         add_grammar_examples(deck, through, start)
+        add_grammar_tables(deck, through, start)
 
 
 def add_grammar_examples(deck, through="B1", start="A1"):
@@ -138,7 +139,49 @@ def add_grammar_examples(deck, through="B1", start="A1"):
 
 def add_b1_examples(deck):
     add_grammar_examples(deck)
+    add_grammar_tables(deck)
     add_topic_examples(deck)
+
+
+def read_grammar_tables():
+    """Yield level, title, note and rows for each table; the first row holds the column headings."""
+    level, title, note, rows = None, None, None, []
+    source = Path(__file__).with_name("grammar_tables.txt")
+    for line in [*source.read_text(encoding="utf-8").splitlines(), "# end"]:
+        if line.startswith("#"):
+            if rows:
+                yield level, title, note, rows
+                rows = []
+            if line.startswith("## "):
+                title, note = line[3:].split("|")
+            else:
+                level = line[2:].strip()
+        elif line.strip():
+            rows.append(line.split("|"))
+
+
+def add_grammar_tables(deck, through="B1", start="A1"):
+    """Add tables whose front shows only the headings, so they can be filled in from memory."""
+    import genanki
+    model = genanki.Model(1947851473, "German grammar tables",
+        fields=[{"name": name} for name in ("Title", "Blank", "Table", "Note")],
+        templates=[{"name": "Fill in the table", "qfmt": "<h3>{{Title}}</h3>{{Blank}}",
+                    "afmt": "<h3>{{Title}}</h3>{{Table}}<p>{{Note}}</p>"}],
+        css=".card {font:18px sans-serif;text-align:center} table {border-collapse:collapse;margin:auto} "
+            "th,td {border:1px solid #8888;padding:5px 9px;text-align:left} p {font-style:italic}")
+
+    def render(rows, blank):
+        lines = ["<tr>" + "".join(f"<th>{html.escape(cell)}</th>" for cell in rows[0]) + "</tr>"]
+        for row in rows[1:]:
+            cells = ["…" if blank else html.escape(cell) for cell in row[1:]]
+            lines.append(f"<tr><th>{html.escape(row[0])}</th>" + "".join(f"<td>{cell}</td>" for cell in cells) + "</tr>")
+        return "<table>" + "".join(lines) + "</table>"
+
+    for level, title, note, rows in read_grammar_tables():
+        if start <= level <= through:
+            deck.add_note(genanki.Note(model=model, guid=genanki.guid_for("grammar-table", title),
+                fields=[html.escape(title), render(rows, True), render(rows, False), html.escape(note)],
+                tags=[level, "Grammar::Tables"]))
 
 
 def add_topic_examples(deck, through="B1", start="A1"):

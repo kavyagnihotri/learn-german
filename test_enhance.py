@@ -132,6 +132,16 @@ class EnhanceTests(unittest.TestCase):
             with patch("enhance.ask", return_value=(dict(reply, Pattern=pattern), "k")), patch("enhance.save"):
                 self.assertEqual(enrich(facts, {}, "B2", "test", None)[0]["Forms"], forms)
 
+    def test_grammar_tables(self):
+        from app import read_grammar_tables
+        tables = list(read_grammar_tables())
+        self.assertEqual(len({title for _, title, _, _ in tables}), len(tables))
+        for level, title, note, rows in tables:
+            self.assertIn(level, ("A1", "A2", "B1", "B2"))
+            self.assertTrue(note and len(rows) > 2, title)
+            self.assertEqual({len(row) for row in rows}, {len(rows[0])}, title)
+            self.assertTrue(all(cell.strip() for row in rows for cell in row), title)
+
     def test_b2_only_grammar(self):
         import genanki
         from app import add_grammar, add_topic_examples
@@ -167,7 +177,8 @@ class EnhanceTests(unittest.TestCase):
                 db = sqlite3.connect(archive.extract("collection.anki2", tmp))
             counts = db.execute("select count(*) from cards group by nid").fetchall()
             db.close()
-        self.assertEqual(set(counts), {(2,)})
+        self.assertEqual(set(counts), {(1,), (2,)})
+        self.assertEqual(counts.count((1,)), sum(n.model.name == "German grammar tables" for n in deck.notes))
         front = vocab.templates[1]["qfmt"]
         for template in vocab.templates:
             self.assertIn("{{Image}}", template["qfmt"])
@@ -199,7 +210,7 @@ class EnhanceTests(unittest.TestCase):
         from app import add_grammar
         deck = genanki.Deck(1001, "Grammar test")
         add_grammar(deck, through="B2")
-        cards = [n for n in deck.notes if "B2" in n.tags and "Grammar::Examples" not in n.tags]
+        cards = [n for n in deck.notes if "B2" in n.tags and n.model.name == "German grammar practice"]
         self.assertEqual(len(cards), 24)
         self.assertEqual(len({n.guid for n in cards}), 24)
         self.assertTrue(all(all(n.fields) for n in cards))

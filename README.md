@@ -27,7 +27,7 @@ Each source note produces two cards, English to German and German to English, wi
 
 IPA comes from eSpeak NG. `german_ipa.tsv.gz` holds Wiktionary transcriptions (CC BY-SA, collected by WikiPron) and replaces eSpeak's result when the two clearly disagree; those entries have no stress marks.
 
-A B1 deck also contains the sentences in `grammar_examples.txt` (A1 to B1) and `b1_topic_examples.txt`, in both directions. Other levels use the exercises in `grammar_cards.txt`, and from B2 also the sentences in `grammar_examples.txt`. C1 and C2 also receive a generated set of 24 exercises. Completed responses are cached under `~/.german-vocabulary` on the generation PC so the same build can resume.
+A B1 deck also contains the sentences in `grammar_examples.txt` (A1 to B1) and `b1_topic_examples.txt`, in both directions, and the tables in `grammar_tables.txt`, whose front shows only the headings. Other levels use the exercises in `grammar_cards.txt`, and from B2 also the sentences in `grammar_examples.txt`. C1 and C2 also receive a generated set of 24 exercises. Completed responses are cached under `~/.german-vocabulary` on the generation PC so the same build can resume.
 
 To build from the command line and verify that every source word is present:
 

@@ -1,0 +1,668 @@
+# A1
+## Definite articles · all four cases|Only the masculine changes in the accusative. Dative plural nouns add -n, masculine and neuter genitive nouns add -s or -es.
+Case|Masculine|Feminine|Neuter|Plural
+Nominativ|der Mann|die Frau|das Kind|die Kinder
+Akkusativ|den Mann|die Frau|das Kind|die Kinder
+Dativ|dem Mann|der Frau|dem Kind|den Kindern
+Genitiv|des Mannes|der Frau|des Kindes|der Kinder
+## Indefinite article and kein · all four cases|Ein has no plural. Kein and the possessives (mein, dein, sein …) take the same endings as ein.
+Case|Masculine|Feminine|Neuter|Plural
+Nominativ|ein / kein|eine / keine|ein / kein|keine
+Akkusativ|einen / keinen|eine / keine|ein / kein|keine
+Dativ|einem / keinem|einer / keiner|einem / keinem|keinen
+Genitiv|eines / keines|einer / keiner|eines / keines|keiner
+## Personal pronouns · Nominativ, Akkusativ, Dativ|The genitive forms (meiner, deiner …) are rare. Possession is shown with mein, dein and so on.
+Nominativ|Akkusativ|Dativ
+ich|mich|mir
+du|dich|dir
+er|ihn|ihm
+sie (she)|sie|ihr
+es|es|ihm
+wir|uns|uns
+ihr|euch|euch
+sie (they)|sie|ihnen
+Sie|Sie|Ihnen
+## Possessive articles · by person|The ending depends on the thing owned: mein Bruder, meine Schwester, meinen Bruder.
+Person|Possessive|Example
+ich|mein|mein Hund
+du|dein|deine Katze
+er / es|sein|sein Auto
+sie (she)|ihr|ihr Auto
+wir|unser|unsere Wohnung
+ihr|euer|eure Wohnung
+sie (they)|ihr|ihre Kinder
+Sie|Ihr|Ihre Adresse
+## Question words · wer and was|Wessen is mostly written. In speech people often say: Wem gehört das?
+Case|Person|Thing
+Nominativ|wer|was
+Akkusativ|wen|was
+Dativ|wem|(mit) was / womit
+Genitiv|wessen|wessen
+## sein, haben, werden · Präsens|These three verbs also build the other tenses and the passive.
+Person|sein|haben|werden
+ich|bin|habe|werde
+du|bist|hast|wirst
+er / sie / es|ist|hat|wird
+wir|sind|haben|werden
+ihr|seid|habt|werdet
+sie / Sie|sind|haben|werden
+## Present tense · regular, vowel change, stem in -t|Vowel changes happen only with du and er/sie/es.
+Person|machen|sprechen|fahren|arbeiten
+ich|mache|spreche|fahre|arbeite
+du|machst|sprichst|fährst|arbeitest
+er / sie / es|macht|spricht|fährt|arbeitet
+wir|machen|sprechen|fahren|arbeiten
+ihr|macht|sprecht|fahrt|arbeitet
+sie / Sie|machen|sprechen|fahren|arbeiten
+## Modal verbs · Präsens|Ich and er/sie/es have the same form and no ending.
+Person|können|müssen|dürfen|sollen|wollen|mögen
+ich|kann|muss|darf|soll|will|mag
+du|kannst|musst|darfst|sollst|willst|magst
+er / sie / es|kann|muss|darf|soll|will|mag
+wir|können|müssen|dürfen|sollen|wollen|mögen
+ihr|könnt|müsst|dürft|sollt|wollt|mögt
+sie / Sie|können|müssen|dürfen|sollen|wollen|mögen
+## Imperative · du, ihr, Sie|Verbs with e to i keep the change (sprich). Verbs with a to ä lose it (fahr).
+Infinitive|du|ihr|Sie
+machen|Mach!|Macht!|Machen Sie!
+sprechen|Sprich!|Sprecht!|Sprechen Sie!
+fahren|Fahr!|Fahrt!|Fahren Sie!
+aufstehen|Steh auf!|Steht auf!|Stehen Sie auf!
+sich setzen|Setz dich!|Setzt euch!|Setzen Sie sich!
+sein|Sei ruhig!|Seid ruhig!|Seien Sie ruhig!
+## Prepositions · which case?|Learn each preposition with its case. Wegen and trotz also appear with the dative in everyday speech.
+Case|Prepositions
+Akkusativ|für, um, durch, gegen, ohne, bis
+Dativ|aus, bei, mit, nach, seit, von, zu, gegenüber, ab
+Akkusativ or Dativ|an, auf, hinter, in, neben, über, unter, vor, zwischen
+Genitiv|wegen, trotz, während, statt, innerhalb, außerhalb
+## Noun gender · typical endings|These endings are reliable. Most other nouns have to be learned with their article.
+Article|Endings|Examples
+der|-ling, -ismus, -or|der Lehrling, der Tourismus, der Motor
+die|-ung, -heit, -keit, -schaft, -ion, -tät, -ei|die Zeitung, die Freiheit, die Nation, die Bäckerei
+das|-chen, -lein, -ment, -um|das Mädchen, das Büchlein, das Dokument, das Museum
+## Noun plurals · the main patterns|Learn every noun with its plural. Feminine nouns very often take -n or -en.
+Pattern|Singular|Plural
+-e|der Tisch|die Tische
+umlaut + -e|der Stuhl|die Stühle
+-er|das Kind|die Kinder
+umlaut + -er|das Haus|die Häuser
+-n|die Lampe|die Lampen
+-en|die Wohnung|die Wohnungen
+-s|das Auto|die Autos
+no ending|das Fenster|die Fenster
+umlaut only|der Apfel|die Äpfel
+## Time expressions · um, am, im|No preposition is used before a year: Ich bin 1995 geboren.
+Use|Preposition|Example
+clock time|um|um acht Uhr
+day|am|am Montag
+date|am|am dritten Mai
+part of the day|am|am Abend (but: in der Nacht)
+month|im|im Juli
+season|im|im Winter
+## Clock times · everyday and official|Halb points to the next hour: halb neun is 8:30.
+Time|Everyday|Official
+8:05|fünf nach acht|acht Uhr fünf
+8:15|Viertel nach acht|acht Uhr fünfzehn
+8:25|fünf vor halb neun|acht Uhr fünfundzwanzig
+8:30|halb neun|acht Uhr dreißig
+8:45|Viertel vor neun|acht Uhr fünfundvierzig
+20:55|fünf vor neun|zwanzig Uhr fünfundfünfzig
+## Places · wohin, wo, woher|People take zu, bei, von. Cities take nach, in, aus.
+Place|Wohin?|Wo?|Woher?
+city|nach Köln|in Köln|aus Köln
+country with article|in die Schweiz|in der Schweiz|aus der Schweiz
+building|ins Kino|im Kino|aus dem Kino
+person|zum Arzt|beim Arzt|vom Arzt
+home|nach Hause|zu Hause|von zu Hause
+## Contractions · preposition + article|These short forms are standard in speech and writing.
+Preposition|Full form|Short form
+in|in dem|im
+in|in das|ins
+an|an dem|am
+an|an das|ans
+zu|zu dem|zum
+zu|zu der|zur
+bei|bei dem|beim
+von|von dem|vom
+## Sentence patterns · where the verb goes|The second part of the verb goes to the end: infinitive, participle or prefix.
+Type|Example
+statement|Ich kaufe heute Brot.
+time first|Heute kaufe ich Brot.
+W-question|Wann kaufst du Brot?
+yes/no question|Kaufst du heute Brot?
+modal verb|Ich muss heute Brot kaufen.
+Perfekt|Ich habe heute Brot gekauft.
+separable verb|Ich kaufe heute ein.
+# A2
+## Reflexive pronouns · Akkusativ and Dativ|Only ich and du show a difference. Use the dative when there is another accusative object.
+Person|Akkusativ|Dativ
+ich|mich|mir
+du|dich|dir
+er / sie / es|sich|sich
+wir|uns|uns
+ihr|euch|euch
+sie / Sie|sich|sich
+## Reflexive verbs · Präsens with Akkusativ and Dativ|In the second column die Hände is the accusative object, so the person is in the dative.
+Person|sich waschen|sich die Hände waschen
+ich|ich wasche mich|ich wasche mir die Hände
+du|du wäschst dich|du wäschst dir die Hände
+er / sie / es|er wäscht sich|er wäscht sich die Hände
+wir|wir waschen uns|wir waschen uns die Hände
+ihr|ihr wascht euch|ihr wascht euch die Hände
+sie / Sie|sie waschen sich|sie waschen sich die Hände
+## Reflexive verbs · all tenses (sich freuen)|Reflexive verbs always form the Perfekt with haben.
+Tense|ich|er / sie / es
+Präsens|ich freue mich|er freut sich
+Präteritum|ich freute mich|er freute sich
+Perfekt|ich habe mich gefreut|er hat sich gefreut
+Plusquamperfekt|ich hatte mich gefreut|er hatte sich gefreut
+Futur I|ich werde mich freuen|er wird sich freuen
+Konjunktiv II|ich würde mich freuen|er würde sich freuen
+## Perfekt · haben or sein|Use sein for movement to a place, for a change of state, and for sein, bleiben and passieren.
+Person|machen (haben)|gehen (sein)
+ich|habe gemacht|bin gegangen
+du|hast gemacht|bist gegangen
+er / sie / es|hat gemacht|ist gegangen
+wir|haben gemacht|sind gegangen
+ihr|habt gemacht|seid gegangen
+sie / Sie|haben gemacht|sind gegangen
+## Past participles · how to form them|Verbs with be-, ver-, er-, ent-, ge-, zer- and verbs in -ieren do not add ge-.
+Type|Infinitive|Participle
+weak|machen|gemacht
+strong|schreiben|geschrieben
+mixed|bringen|gebracht
+separable|einkaufen|eingekauft
+inseparable|verstehen|verstanden
+-ieren|telefonieren|telefoniert
+## sein, haben, werden · Präteritum|These forms are normal in spoken German too.
+Person|sein|haben|werden
+ich|war|hatte|wurde
+du|warst|hattest|wurdest
+er / sie / es|war|hatte|wurde
+wir|waren|hatten|wurden
+ihr|wart|hattet|wurdet
+sie / Sie|waren|hatten|wurden
+## Modal verbs · Präteritum|Möchte has no past form. Use wollte instead.
+Person|können|müssen|dürfen|sollen|wollen
+ich|konnte|musste|durfte|sollte|wollte
+du|konntest|musstest|durftest|solltest|wolltest
+er / sie / es|konnte|musste|durfte|sollte|wollte
+wir|konnten|mussten|durften|sollten|wollten
+ihr|konntet|musstet|durftet|solltet|wolltet
+sie / Sie|konnten|mussten|durften|sollten|wollten
+## Verbs with the dative|The person stands in the dative even where English has a direct object.
+Verb|Example
+helfen|Ich helfe dir.
+danken|Wir danken Ihnen.
+gehören|Das Rad gehört mir.
+gefallen|Das Bild gefällt ihr.
+schmecken|Die Suppe schmeckt ihm.
+passen|Die Schuhe passen mir nicht.
+antworten|Antworte mir bitte!
+zuhören|Hör mir zu!
+glauben|Ich glaube dir.
+## Comparative and superlative · irregular forms|Many short adjectives add an umlaut: alt, älter, am ältesten.
+Positive|Comparative|Superlative
+gut|besser|am besten
+viel|mehr|am meisten
+gern|lieber|am liebsten
+hoch|höher|am höchsten
+nah|näher|am nächsten
+groß|größer|am größten
+teuer|teurer|am teuersten
+## dieser, welcher, jeder · all four cases|Jeder is only singular. Its plural is alle.
+Case|Masculine|Feminine|Neuter|Plural
+Nominativ|dieser|diese|dieses|diese
+Akkusativ|diesen|diese|dieses|diese
+Dativ|diesem|dieser|diesem|diesen
+Genitiv|dieses|dieser|dieses|dieser
+## Placing and position · verb pairs|The verbs of placing take the accusative (wohin?), the verbs of position the dative (wo?).
+Meaning|Wohin? (Akkusativ)|Wo? (Dativ)
+lying|Ich lege das Buch auf den Tisch.|Das Buch liegt auf dem Tisch.
+standing|Ich stelle die Flasche auf den Tisch.|Die Flasche steht auf dem Tisch.
+sitting|Ich setze das Kind auf den Stuhl.|Das Kind sitzt auf dem Stuhl.
+hanging|Ich hänge das Bild an die Wand.|Das Bild hängt an der Wand.
+## Two-way prepositions · all nine|Motion towards a destination takes the accusative, a location takes the dative.
+Preposition|Wohin? (Akkusativ)|Wo? (Dativ)
+in|in den Garten|im Garten
+an|an den See|am See
+auf|auf den Tisch|auf dem Tisch
+unter|unter den Tisch|unter dem Tisch
+über|über den Tisch|über dem Tisch
+vor|vor das Haus|vor dem Haus
+hinter|hinter das Haus|hinter dem Haus
+neben|neben die Tür|neben der Tür
+zwischen|zwischen die Stühle|zwischen den Stühlen
+## Time · seit, vor, in, ab, bis|Seit describes something that still continues, so German uses the present tense.
+Preposition|Meaning|Example
+seit|since, for|Ich wohne seit zwei Jahren hier.
+vor|ago|Er ist vor einer Stunde gegangen.
+in|in (from now)|Der Kurs beginnt in einer Woche.
+ab|from … on|Ab Montag habe ich Urlaub.
+bis|until|Ich arbeite bis Freitag.
+während (+ Genitiv)|during|Während des Essens klingelte es.
+## Pronouns without a noun · einer, keiner, meiner|Hast du einen Stift? – Ja, hier ist einer. The plural of einer is welche.
+Case|Masculine|Feminine|Neuter|Plural
+Nominativ|einer / keiner|eine / keine|eins / keins|welche / keine
+Akkusativ|einen / keinen|eine / keine|eins / keins|welche / keine
+Dativ|einem / keinem|einer / keiner|einem / keinem|welchen / keinen
+## Order of two objects|A pronoun comes before a noun. With two pronouns the accusative comes first.
+Objects|Example
+two nouns|Ich gebe dem Kind das Buch.
+dative pronoun|Ich gebe ihm das Buch.
+accusative pronoun|Ich gebe es dem Kind.
+two pronouns|Ich gebe es ihm.
+## Negative words · pairs|Ist er schon da? – Nein, noch nicht. Wohnt er noch hier? – Nein, nicht mehr.
+Positive|Negative
+etwas|nichts
+jemand|niemand
+immer|nie / niemals
+irgendwo|nirgends / nirgendwo
+schon|noch nicht
+noch|nicht mehr
+noch ein|kein … mehr
+## Modal verbs · meaning and negative|Nicht müssen means there is no need. A prohibition is nicht dürfen.
+Verb|Positive|Negative
+können|Ich kann kommen. (ability, possibility)|Ich kann nicht kommen. (not able)
+müssen|Ich muss kommen. (necessity)|Ich muss nicht kommen. (no need)
+dürfen|Ich darf kommen. (permission)|Ich darf nicht kommen. (forbidden)
+sollen|Ich soll kommen. (someone wants it)|Ich soll nicht kommen. (someone is against it)
+wollen|Ich will kommen. (intention)|Ich will nicht kommen. (refusal)
+# B1
+## Overview of the tenses · ich|The Plusquamperfekt describes something that happened before another past event. Futur II is mostly used for assumptions about the past.
+Tense|machen|gehen
+Präsens|ich mache|ich gehe
+Präteritum|ich machte|ich ging
+Perfekt|ich habe gemacht|ich bin gegangen
+Plusquamperfekt|ich hatte gemacht|ich war gegangen
+Futur I|ich werde machen|ich werde gehen
+Futur II|ich werde gemacht haben|ich werde gegangen sein
+## Präteritum · weak, strong, mixed|Strong verbs have no ending with ich and er/sie/es.
+Person|machen|gehen|bringen
+ich|machte|ging|brachte
+du|machtest|gingst|brachtest
+er / sie / es|machte|ging|brachte
+wir|machten|gingen|brachten
+ihr|machtet|gingt|brachtet
+sie / Sie|machten|gingen|brachten
+## Plusquamperfekt · haben or sein|Take the Präteritum of haben or sein and add the participle.
+Person|machen (haben)|gehen (sein)
+ich|hatte gemacht|war gegangen
+du|hattest gemacht|warst gegangen
+er / sie / es|hatte gemacht|war gegangen
+wir|hatten gemacht|waren gegangen
+ihr|hattet gemacht|wart gegangen
+sie / Sie|hatten gemacht|waren gegangen
+## Futur I · werden + infinitive|For plans, German usually prefers the present with a time word: Morgen fahre ich nach Köln.
+Person|fahren
+ich|werde fahren
+du|wirst fahren
+er / sie / es|wird fahren
+wir|werden fahren
+ihr|werdet fahren
+sie / Sie|werden fahren
+## Separable verbs · all tenses (aufstehen)|The ge- of the participle and the zu of the infinitive go between prefix and verb.
+Form|Example
+Präsens|ich stehe auf
+Präteritum|ich stand auf
+Perfekt|ich bin aufgestanden
+Plusquamperfekt|ich war aufgestanden
+Futur I|ich werde aufstehen
+with a modal verb|ich muss aufstehen
+with zu|Ich versuche, früh aufzustehen.
+subordinate clause|…, weil ich früh aufstehe
+## Konjunktiv II · sein, haben, werden, können|Most other verbs use würde with the infinitive: ich würde gehen.
+Person|sein|haben|werden|können
+ich|wäre|hätte|würde|könnte
+du|wärst|hättest|würdest|könntest
+er / sie / es|wäre|hätte|würde|könnte
+wir|wären|hätten|würden|könnten
+ihr|wärt|hättet|würdet|könntet
+sie / Sie|wären|hätten|würden|könnten
+## Konjunktiv II · now and in the past|There is only one past form. Choose hätte or wäre as in the Perfekt.
+Time|machen|gehen
+now or future|ich würde machen|ich würde gehen
+past|ich hätte gemacht|ich wäre gegangen
+past with modal verb|ich hätte machen sollen|ich hätte gehen müssen
+## Passive · tenses|In the Perfekt and Plusquamperfekt the participle of werden is worden, without ge-.
+Tense|Example
+Präsens|Das Auto wird repariert.
+Präteritum|Das Auto wurde repariert.
+Perfekt|Das Auto ist repariert worden.
+Plusquamperfekt|Das Auto war repariert worden.
+Futur I|Das Auto wird repariert werden.
+with a modal verb|Das Auto muss repariert werden.
+state (sein)|Das Auto ist repariert.
+## Adjective endings · after der, die, das|The ending is -e in five places and -en everywhere else.
+Case|Masculine|Feminine|Neuter|Plural
+Nominativ|der neue Tisch|die neue Lampe|das neue Sofa|die neuen Möbel
+Akkusativ|den neuen Tisch|die neue Lampe|das neue Sofa|die neuen Möbel
+Dativ|dem neuen Tisch|der neuen Lampe|dem neuen Sofa|den neuen Möbeln
+Genitiv|des neuen Tisches|der neuen Lampe|des neuen Sofas|der neuen Möbel
+## Adjective endings · after ein, kein, mein|Where ein has no ending, the adjective shows the gender: ein neuer Tisch, ein neues Sofa.
+Case|Masculine|Feminine|Neuter|Plural
+Nominativ|ein neuer Tisch|eine neue Lampe|ein neues Sofa|keine neuen Möbel
+Akkusativ|einen neuen Tisch|eine neue Lampe|ein neues Sofa|keine neuen Möbel
+Dativ|einem neuen Tisch|einer neuen Lampe|einem neuen Sofa|keinen neuen Möbeln
+Genitiv|eines neuen Tisches|einer neuen Lampe|eines neuen Sofas|keiner neuen Möbel
+## Adjective endings · without an article|The adjective takes the ending of der, die, das, except in the masculine and neuter genitive, which take -en.
+Case|Masculine|Feminine|Neuter|Plural
+Nominativ|heißer Tee|kalte Milch|kaltes Wasser|frische Eier
+Akkusativ|heißen Tee|kalte Milch|kaltes Wasser|frische Eier
+Dativ|heißem Tee|kalter Milch|kaltem Wasser|frischen Eiern
+Genitiv|heißen Tees|kalter Milch|kalten Wassers|frischer Eier
+## Relative pronouns · all four cases|They match the definite article except in the genitive and the dative plural.
+Case|Masculine|Feminine|Neuter|Plural
+Nominativ|der|die|das|die
+Akkusativ|den|die|das|die
+Dativ|dem|der|dem|denen
+Genitiv|dessen|deren|dessen|deren
+## Weak nouns (n-declension)|These nouns add -n or -en everywhere except the nominative singular. Herr has -n in the singular and -en in the plural.
+Case|der Kollege|der Student|der Herr
+Nominativ|der Kollege|der Student|der Herr
+Akkusativ|den Kollegen|den Studenten|den Herrn
+Dativ|dem Kollegen|dem Studenten|dem Herrn
+Genitiv|des Kollegen|des Studenten|des Herrn
+Plural|die Kollegen|die Studenten|die Herren
+## Reflexive verbs with a preposition + Akkusativ|Learn the verb, the preposition and the case together.
+Verb|Example
+sich freuen auf|Ich freue mich auf den Urlaub.
+sich freuen über|Ich freue mich über das Geschenk.
+sich interessieren für|Er interessiert sich für Musik.
+sich ärgern über|Sie ärgert sich über den Lärm.
+sich erinnern an|Wir erinnern uns an dich.
+sich kümmern um|Kümmerst du dich um den Hund?
+sich bewerben um|Ich bewerbe mich um die Stelle.
+sich vorbereiten auf|Er bereitet sich auf die Prüfung vor.
+sich gewöhnen an|Ich gewöhne mich an das Wetter.
+## Reflexive verbs with a preposition + Dativ|Mit, von and bei always take the dative. Vor takes it in this pattern.
+Verb|Example
+sich treffen mit|Ich treffe mich mit meiner Freundin.
+sich beschäftigen mit|Er beschäftigt sich mit dem Thema.
+sich verabschieden von|Wir verabschieden uns von den Gästen.
+sich trennen von|Sie hat sich von ihrem Mann getrennt.
+sich entschuldigen bei|Ich entschuldige mich bei dir.
+sich fürchten vor|Das Kind fürchtet sich vor dem Hund.
+## Reflexive verbs with a dative pronoun|The pronoun is mir or dir because the verb also has an accusative object.
+Verb|Example
+sich etwas merken|Ich merke mir die Nummer.
+sich etwas vorstellen|Stell dir das mal vor!
+sich etwas ansehen|Ich sehe mir den Film an.
+sich etwas wünschen|Was wünschst du dir?
+sich etwas leisten|Das kann ich mir nicht leisten.
+sich Sorgen machen|Mach dir keine Sorgen!
+## wo- and da- words · for things|For people use the preposition with a pronoun: Auf wen? – Auf ihn.
+Preposition|Question|Answer
+auf|worauf?|darauf
+an|woran?|daran
+über|worüber?|darüber
+für|wofür?|dafür
+mit|womit?|damit
+von|wovon?|davon
+um|worum?|darum
+## Connectors and the position of the verb|After und, aber, oder, denn and sondern the word order does not change.
+Type|Connectors|Example
+position 0|und, aber, oder, denn, sondern|…, denn ich bin müde.
+verb directly after|deshalb, trotzdem, dann, sonst, danach|Deshalb bleibe ich zu Hause.
+verb at the end|weil, dass, wenn, ob, obwohl, damit, als|…, weil ich müde bin.
+infinitive with zu|um … zu, ohne … zu, statt … zu|…, um Geld zu sparen.
+## Irregular verbs 1 · a, e|Third person present, Präteritum and Perfekt.
+Infinitive|Präsens|Präteritum|Perfekt
+essen|isst|aß|hat gegessen
+fahren|fährt|fuhr|ist gefahren
+fallen|fällt|fiel|ist gefallen
+geben|gibt|gab|hat gegeben
+gehen|geht|ging|ist gegangen
+helfen|hilft|half|hat geholfen
+lassen|lässt|ließ|hat gelassen
+lesen|liest|las|hat gelesen
+nehmen|nimmt|nahm|hat genommen
+## Irregular verbs 2 · schlafen to werden|Third person present, Präteritum and Perfekt.
+Infinitive|Präsens|Präteritum|Perfekt
+schlafen|schläft|schlief|hat geschlafen
+sehen|sieht|sah|hat gesehen
+sprechen|spricht|sprach|hat gesprochen
+stehen|steht|stand|hat gestanden
+tragen|trägt|trug|hat getragen
+treffen|trifft|traf|hat getroffen
+vergessen|vergisst|vergaß|hat vergessen
+waschen|wäscht|wusch|hat gewaschen
+werden|wird|wurde|ist geworden
+## Irregular verbs 3 · i, ie, ei|Verbs with ei usually change to ie or i in the past.
+Infinitive|Präsens|Präteritum|Perfekt
+beginnen|beginnt|begann|hat begonnen
+bleiben|bleibt|blieb|ist geblieben
+finden|findet|fand|hat gefunden
+fliegen|fliegt|flog|ist geflogen
+schreiben|schreibt|schrieb|hat geschrieben
+schließen|schließt|schloss|hat geschlossen
+singen|singt|sang|hat gesungen
+trinken|trinkt|trank|hat getrunken
+verlieren|verliert|verlor|hat verloren
+ziehen|zieht|zog|hat gezogen
+## Irregular verbs 4 · mixed and others|Mixed verbs change their vowel and add -te.
+Infinitive|Präsens|Präteritum|Perfekt
+bringen|bringt|brachte|hat gebracht
+denken|denkt|dachte|hat gedacht
+kennen|kennt|kannte|hat gekannt
+nennen|nennt|nannte|hat genannt
+wissen|weiß|wusste|hat gewusst
+kommen|kommt|kam|ist gekommen
+laufen|läuft|lief|ist gelaufen
+rufen|ruft|rief|hat gerufen
+tun|tut|tat|hat getan
+## Which adjective ending after which word?|In the plural, alle and beide work like die, while viele, einige, wenige and numbers work like no article.
+Pattern|Words|Example
+like der|dieser, jeder, welcher, alle, beide|dieser neue Film, alle neuen Filme
+like ein|kein, mein, dein, sein, ihr, unser, euer|mein neuer Film, keine neuen Filme
+no article|viele, einige, wenige, mehrere, zwei|viele neue Filme, zwei neue Filme
+## Verbs with a preposition + Akkusativ|Learn the verb, the preposition and the case together.
+Verb|Example
+warten auf|Ich warte auf den Bus.
+denken an|Sie denkt an ihren Vater.
+glauben an|Wir glauben an den Erfolg.
+bitten um|Er bittet um einen Rat.
+sprechen über|Sie sprechen über den Film.
+antworten auf|Antworte bitte auf die Frage!
+achten auf|Achten Sie auf die Stufe!
+danken für|Ich danke dir für deine Hilfe.
+sorgen für|Er sorgt für die Kinder.
+## Verbs with a preposition + Dativ|Aus, bei, mit, nach, von and zu always take the dative. An and vor take it with these verbs.
+Verb|Example
+anfangen mit|Wir fangen mit der Arbeit an.
+aufhören mit|Hör bitte mit dem Lärm auf!
+abhängen von|Das hängt vom Wetter ab.
+träumen von|Ich träume von einem Garten.
+fragen nach|Sie fragt nach dem Weg.
+teilnehmen an|Er nimmt an dem Kurs teil.
+gehören zu|Das gehört zu meinen Aufgaben.
+bestehen aus|Das Buch besteht aus drei Teilen.
+warnen vor|Ich warne dich vor dem Hund.
+## Adjectives with a preposition|The preposition and case are fixed, just as with verbs.
+Adjective|Case|Example
+stolz auf|Akkusativ|Er ist stolz auf seine Tochter.
+verantwortlich für|Akkusativ|Sie ist für das Projekt verantwortlich.
+froh über|Akkusativ|Ich bin froh über die Nachricht.
+zufrieden mit|Dativ|Wir sind mit dem Ergebnis zufrieden.
+interessiert an|Dativ|Sie ist an der Stelle interessiert.
+begeistert von|Dativ|Er ist von dem Film begeistert.
+verheiratet mit|Dativ|Sie ist mit einem Arzt verheiratet.
+## The three uses of werden|The form that follows werden shows which use it is.
+Use|Followed by|Example
+to become|noun or adjective|Es wird kalt.
+Futur I|infinitive|Ich werde dich anrufen.
+passive|participle|Die Tür wird geöffnet.
+## Conjunctions of time|All of these send the verb to the end.
+Conjunction|Use|Example
+als|once in the past|Als ich klein war, wohnten wir in Ulm.
+wenn|repeated, present or future|Wenn ich Zeit habe, lese ich.
+während|at the same time|Während er kocht, decke ich den Tisch.
+bevor|before another action|Bevor wir essen, waschen wir uns die Hände.
+nachdem|after another action|Nachdem wir gegessen hatten, gingen wir spazieren.
+seitdem|from then until now|Seitdem er Sport macht, schläft er besser.
+bis|until|Warte, bis ich zurück bin.
+sobald|as soon as|Sobald ich da bin, rufe ich an.
+## One idea, different connectors|The meaning is similar, but the position of the verb changes.
+Meaning|Verb at the end|Main clause|Preposition
+reason|weil es regnet|denn es regnet|wegen des Regens
+contrast|obwohl es regnet|trotzdem gehen wir|trotz des Regens
+time|während wir essen|gleichzeitig essen wir|während des Essens
+purpose|damit ich gesund bleibe|dafür mache ich Sport|für meine Gesundheit
+## Two-part connectors|Weder … noch already contains the negation.
+Connector|Meaning|Example
+sowohl … als auch|both … and|Sie spricht sowohl Deutsch als auch Türkisch.
+nicht nur …, sondern auch|not only … but also|Er ist nicht nur nett, sondern auch klug.
+entweder … oder|either … or|Entweder kommst du mit oder du bleibst hier.
+weder … noch|neither … nor|Ich habe weder Zeit noch Lust.
+zwar …, aber|admittedly … but|Das ist zwar teuer, aber gut.
+je …, desto|the … the|Je früher, desto besser.
+## Word order in the middle of the sentence|This is the neutral order. Anything you want to stress can move to the front.
+Position|Question|Example
+1 time|wann?|Ich fahre morgen …
+2 reason|warum?|… wegen der Arbeit …
+3 manner|wie?|… mit dem Zug …
+4 place|wo? wohin?|… nach Berlin.
+## Irregular verbs 5 · ei – ie – ie and ei – i – i|Third person present, Präteritum and Perfekt.
+Infinitive|Präsens|Präteritum|Perfekt
+steigen|steigt|stieg|ist gestiegen
+scheinen|scheint|schien|hat geschienen
+leihen|leiht|lieh|hat geliehen
+entscheiden|entscheidet|entschied|hat entschieden
+beweisen|beweist|bewies|hat bewiesen
+schneiden|schneidet|schnitt|hat geschnitten
+streiten|streitet|stritt|hat gestritten
+leiden|leidet|litt|hat gelitten
+vergleichen|vergleicht|verglich|hat verglichen
+## Irregular verbs 6 · i – a – u and i – a – o|Third person present, Präteritum and Perfekt.
+Infinitive|Präsens|Präteritum|Perfekt
+springen|springt|sprang|ist gesprungen
+verschwinden|verschwindet|verschwand|ist verschwunden
+gelingen|gelingt|gelang|ist gelungen
+klingen|klingt|klang|hat geklungen
+verbinden|verbindet|verband|hat verbunden
+zwingen|zwingt|zwang|hat gezwungen
+gewinnen|gewinnt|gewann|hat gewonnen
+schwimmen|schwimmt|schwamm|ist geschwommen
+## Irregular verbs 7 · ie – o – o and similar|Third person present, Präteritum and Perfekt.
+Infinitive|Präsens|Präteritum|Perfekt
+bieten|bietet|bot|hat geboten
+abbiegen|biegt ab|bog ab|ist abgebogen
+frieren|friert|fror|hat gefroren
+riechen|riecht|roch|hat gerochen
+fließen|fließt|floss|ist geflossen
+genießen|genießt|genoss|hat genossen
+schieben|schiebt|schob|hat geschoben
+heben|hebt|hob|hat gehoben
+lügen|lügt|log|hat gelogen
+## Irregular verbs 8 · e – a – o and e – a – e|The e becomes i or ie in the du and er/sie/es forms.
+Infinitive|Präsens|Präteritum|Perfekt
+brechen|bricht|brach|hat gebrochen
+sterben|stirbt|starb|ist gestorben
+werfen|wirft|warf|hat geworfen
+stehlen|stiehlt|stahl|hat gestohlen
+empfehlen|empfiehlt|empfahl|hat empfohlen
+sich bewerben|bewirbt sich|bewarb sich|hat sich beworben
+messen|misst|maß|hat gemessen
+treten|tritt|trat|ist getreten
+geschehen|geschieht|geschah|ist geschehen
+## Irregular verbs 9 · a – ie – a and a – u – a|The a usually becomes ä in the du and er/sie/es forms.
+Infinitive|Präsens|Präteritum|Perfekt
+halten|hält|hielt|hat gehalten
+raten|rät|riet|hat geraten
+braten|brät|briet|hat gebraten
+fangen|fängt|fing|hat gefangen
+einladen|lädt ein|lud ein|hat eingeladen
+schlagen|schlägt|schlug|hat geschlagen
+wachsen|wächst|wuchs|ist gewachsen
+## Irregular verbs 10 · sein, haben and others|Third person present, Präteritum and Perfekt.
+Infinitive|Präsens|Präteritum|Perfekt
+sein|ist|war|ist gewesen
+haben|hat|hatte|hat gehabt
+bitten|bittet|bat|hat gebeten
+sitzen|sitzt|saß|hat gesessen
+liegen|liegt|lag|hat gelegen
+heißen|heißt|hieß|hat geheißen
+hängen (position)|hängt|hing|hat gehangen
+stoßen|stößt|stieß|hat gestoßen
+brennen|brennt|brannte|hat gebrannt
+rennen|rennt|rannte|ist gerannt
+# B2
+## Konjunktiv I · sein, haben, gehen, können|Forms that look like the indicative are replaced by Konjunktiv II: sie hätten instead of sie haben.
+Person|sein|haben|gehen|können
+er / sie / es|sei|habe|gehe|könne
+wir|seien|hätten|gingen / würden gehen|könnten
+sie / Sie|seien|hätten|gingen / würden gehen|könnten
+## Reported speech · tenses|All past tenses of direct speech become a single past form.
+Direct speech|Reported speech
+„Ich bin krank.“|Er sagt, er sei krank.
+„Ich war krank.“|Er sagt, er sei krank gewesen.
+„Ich habe angerufen.“|Er sagt, er habe angerufen.
+„Ich werde anrufen.“|Er sagt, er werde anrufen.
+„Ruf mich an!“|Er sagt, ich solle ihn anrufen.
+## Futur II · werden + participle + haben / sein|Used for something completed by a future point, or for an assumption about the past.
+Person|machen|gehen
+ich|werde gemacht haben|werde gegangen sein
+du|wirst gemacht haben|wirst gegangen sein
+er / sie / es|wird gemacht haben|wird gegangen sein
+wir|werden gemacht haben|werden gegangen sein
+ihr|werdet gemacht haben|werdet gegangen sein
+sie / Sie|werden gemacht haben|werden gegangen sein
+## Passive with modal verbs · tenses|The passive infinitive repariert werden never changes.
+Tense|Example
+Präsens|Das Auto muss repariert werden.
+Präteritum|Das Auto musste repariert werden.
+Perfekt|Das Auto hat repariert werden müssen.
+Konjunktiv II|Das Auto müsste repariert werden.
+Konjunktiv II past|Das Auto hätte repariert werden müssen.
+## Modal verbs · how sure is the speaker?|For assumptions about the past, use a participle with haben or sein: Er muss krank gewesen sein.
+Certainty|Verb|Example
+almost certain|müssen|Er muss zu Hause sein.
+very likely|müsste|Er müsste bald kommen.
+probable|dürfte|Das dürfte stimmen.
+possible|können / könnten|Sie könnte recht haben.
+impossible|nicht können|Das kann nicht wahr sein.
+someone else's claim|sollen|Er soll sehr reich sein.
+own claim, doubted|wollen|Er will nichts gesehen haben.
+## Prepositions with the genitive|These are typical of formal and written German.
+Preposition|Meaning|Example
+aufgrund|because of|aufgrund des Wetters
+infolge|as a result of|infolge des Unfalls
+trotz|despite|trotz des Regens
+anhand|on the basis of|anhand eines Beispiels
+mithilfe|with the help of|mithilfe einer App
+anlässlich|on the occasion of|anlässlich des Jubiläums
+bezüglich|regarding|bezüglich Ihrer Anfrage
+innerhalb|within|innerhalb einer Woche
+## Noun-verb phrases|In formal German these often replace a simple verb.
+Phrase|Simple verb
+eine Entscheidung treffen|entscheiden
+eine Frage stellen|fragen
+einen Antrag stellen|beantragen
+Kritik üben an|kritisieren
+in Anspruch nehmen|nutzen
+zum Ausdruck bringen|ausdrücken
+zur Verfügung stellen|bereitstellen
+Abschied nehmen von|sich verabschieden
+## Verbal and nominal style|Nominal style is common in reports, laws and newspapers.
+Meaning|Clause|Noun phrase
+reason|weil der Zug verspätet war|wegen der Verspätung des Zuges
+contrast|obwohl es stark regnete|trotz des starken Regens
+before|bevor das Spiel beginnt|vor Beginn des Spiels
+after|nachdem er angekommen war|nach seiner Ankunft
+purpose|um die Qualität zu verbessern|zur Verbesserung der Qualität
+condition|wenn es regnet|bei Regen
+means|indem man Energie spart|durch das Sparen von Energie
+## Passive and its alternatives|All of these mean that the problem can or must be solved.
+Form|Example
+passive with können|Das Problem kann gelöst werden.
+sich lassen|Das Problem lässt sich lösen.
+sein + zu|Das Problem ist zu lösen.
+-bar|Das Problem ist lösbar.
+man|Man kann das Problem lösen.
+## Participles as adjectives|Partizip I is active and still going on. Partizip II is usually passive or completed.
+Type|Phrase|Relative clause
+Partizip I|der lachende Mann|der Mann, der lacht
+Partizip II (passive)|das gekaufte Auto|das Auto, das gekauft wurde
+Partizip II (completed)|der angekommene Zug|der Zug, der angekommen ist
+zu + Partizip I|die zu lösende Aufgabe|die Aufgabe, die gelöst werden muss
