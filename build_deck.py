@@ -80,17 +80,62 @@ def add_extra_words(groups, path):
     return len(extra)
 
 
+def prepare_words(groups, corrections, excluded):
+    """Apply corrections, then drop repeats and words that another deck already teaches."""
+    known, unused, counts = set(), set(corrections), collections.Counter()
+    for path in excluded:
+        if path.suffix == ".json":
+            known |= {source_facts(f)["German"].casefold() for f in json.loads(path.read_text(encoding="utf-8"))}
+            continue
+        for rows in read_deck(path.read_bytes(), raw=True).values():
+            side = german_side(rows)
+            known |= {source_facts(fields, side)["German"].casefold() for _, fields in rows}
+    # These share their spelling with a B1 word but teach another meaning.
+    known -= {"abnehmen", "anziehen", "leisten"} if excluded else set()
+    prepared, seen = {}, set()
+    for mid, rows in groups.items():
+        side = german_side(rows)
+        for guid, fields in rows:
+            facts = source_facts(fields, side)
+            original = facts["German"]
+            if original in corrections:
+                unused.discard(original)
+                if corrections[original] is None:
+                    counts["repeated"] += 1
+                    continue
+                facts["German"], facts["English"] = corrections[original]
+                counts["corrected"] += 1
+            word = facts["German"].casefold()
+            if word in known or word in seen:
+                counts["already known" if word in known else "repeated"] += 1
+                continue
+            seen.add(word)
+            row = {"German": facts["German"], "English": facts["English"]} if original in corrections else fields
+            prepared.setdefault(f"{mid}-corrected" if original in corrections else mid, []).append((guid, row))
+    if unused:
+        raise ValueError(f"Corrections match no source word: {sorted(unused)}")
+    print(f"Prepared {sum(map(len, prepared.values()))} words: {dict(counts)}", flush=True)
+    return prepared
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("level", choices=LEVELS)
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--extra", type=Path, help="JSON file with additional words in the B1 source format")
+    parser.add_argument("--corrections", type=Path, help="JSON object: source headword to [German, English] or null")
+    parser.add_argument("--exclude", type=Path, action="append", default=[],
+                        help="leave out words already in this deck or JSON word list")
+    parser.add_argument("--grammar-from", choices=LEVELS, default="A1", help="lowest grammar level to include")
     parser.add_argument("--sample", type=int, help="build only this many randomly chosen words")
     parser.add_argument("--cache", type=Path, default=Path.home() / ".german-vocabulary" / "enrichment.sqlite3")
     args = parser.parse_args()
     data = args.source.read_bytes()
     groups = read_deck(data, raw=True)
+    if args.corrections or args.exclude:
+        corrections = json.loads(args.corrections.read_text(encoding="utf-8")) if args.corrections else {}
+        groups = prepare_words(groups, corrections, args.exclude)
     if args.extra:
         print(f"Added {add_extra_words(groups, args.extra)} extra words", flush=True)
     if args.sample:
@@ -112,7 +157,8 @@ def main():
             print(f"{time.strftime('%H:%M:%S')} Progress {shown}%", flush=True)
 
     args.cache.parent.mkdir(exist_ok=True)
-    package = enhance(data, groups, args.level, args.model, progress, args.cache, auto_pictures=True)
+    package = enhance(data, groups, args.level, args.model, progress, args.cache, auto_pictures=True,
+                      grammar_from=args.grammar_from)
     print(verify(package, groups, args.level), flush=True)
     name = f"German {args.level} Enhanced" + (f" - test of {total} words" if args.sample else "")
     print("Completed:", save_completed_deck(name, package), flush=True)

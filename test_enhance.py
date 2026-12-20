@@ -132,6 +132,25 @@ class EnhanceTests(unittest.TestCase):
             with patch("enhance.ask", return_value=(dict(reply, Pattern=pattern), "k")), patch("enhance.save"):
                 self.assertEqual(enrich(facts, {}, "B2", "test", None)[0]["Forms"], forms)
 
+    def test_b2_only_grammar(self):
+        import genanki
+        from app import add_grammar, add_topic_examples
+        deck = genanki.Deck(1004, "B2")
+        add_grammar(deck, through="B2", start="B2")
+        add_topic_examples(deck, through="B2", start="B2")
+        self.assertEqual({n.tags[0] for n in deck.notes}, {"B2"})
+        self.assertEqual(len({n.guid for n in deck.notes}), len(deck.notes))
+
+    def test_prepare_words(self):
+        from build_deck import prepare_words
+        rows = [("1", {"Front": "das Pfeil(e)", "Back": "the arrow(s)"}), ("2", {"Front": "der Duft", "Back": "the scent"}),
+                ("3", {"Front": "der Duft", "Back": "the smell"})]
+        groups = prepare_words({7: rows}, {"das Pfeil(e)": ["der Pfeil", "the arrow"]}, [])
+        facts = [source_facts(f, "Front")["German"] for group in groups.values() for _, f in group]
+        self.assertEqual(sorted(facts), ["der Duft", "der Pfeil"])
+        with self.assertRaises(ValueError):
+            prepare_words({7: rows}, {"fehlt": None}, [])
+
     def test_both_directions(self):
         import sqlite3
         import genanki
@@ -180,7 +199,7 @@ class EnhanceTests(unittest.TestCase):
         from app import add_grammar
         deck = genanki.Deck(1001, "Grammar test")
         add_grammar(deck, through="B2")
-        cards = [n for n in deck.notes if "B2" in n.tags]
+        cards = [n for n in deck.notes if "B2" in n.tags and "Grammar::Examples" not in n.tags]
         self.assertEqual(len(cards), 24)
         self.assertEqual(len({n.guid for n in cards}), 24)
         self.assertTrue(all(all(n.fields) for n in cards))

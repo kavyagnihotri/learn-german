@@ -93,7 +93,7 @@ def generate(word, model, supplied=None):
     return {"English": word, **{k: entry[k].strip() for k in MODEL_FIELDS}}
 
 
-def add_grammar(deck, through="B1"):
+def add_grammar(deck, through="B1", start="A1"):
     import genanki
     model = genanki.Model(1947851340, "German grammar practice",
         fields=[{"name": name} for name in ("Prompt", "Answer", "Explanation")],
@@ -103,7 +103,7 @@ def add_grammar(deck, through="B1"):
         if line.startswith("#") or not line.strip():
             continue
         level, topic, prompt, answer, explanation = line.split("|")
-        if level > through:
+        if not start <= level <= through:
             continue
         deck.add_note(genanki.Note(model=model, guid=genanki.guid_for("grammar", prompt),
             fields=[html.escape(value) for value in (prompt, answer, explanation)],
@@ -111,10 +111,10 @@ def add_grammar(deck, through="B1"):
 
 
     if through >= "B1":
-        add_grammar_examples(deck)
+        add_grammar_examples(deck, through, start)
 
 
-def add_grammar_examples(deck):
+def add_grammar_examples(deck, through="B1", start="A1"):
     import genanki
     model = genanki.Model(1947851471, "German grammar examples",
         fields=[{"name": name} for name in ("Pattern", "German", "English", "Explanation")],
@@ -128,6 +128,8 @@ def add_grammar_examples(deck):
         if line.startswith("# "):
             level = line[2:].strip()
             continue
+        if not start <= level <= through:
+            continue
         pattern, german, english, explanation = line.split("|")
         deck.add_note(genanki.Note(model=model, guid=genanki.guid_for("grammar-example", pattern),
             fields=[html.escape(v) for v in (pattern, german, english, explanation)],
@@ -135,8 +137,12 @@ def add_grammar_examples(deck):
 
 
 def add_b1_examples(deck):
-    import genanki
     add_grammar_examples(deck)
+    add_topic_examples(deck)
+
+
+def add_topic_examples(deck, through="B1", start="A1"):
+    import genanki
     model = genanki.Model(1947851472, "German everyday examples",
         fields=[{"name": name} for name in ("Topic", "Situation", "German", "English")],
         templates=[{"name": "Example", "qfmt": "<b>{{Situation}}</b><p>{{German}}</p>",
@@ -144,11 +150,17 @@ def add_b1_examples(deck):
                    {"name": "Produce German", "qfmt": "<b>{{Situation}}</b><p>{{English}}</p>",
                     "afmt": "{{FrontSide}}<hr id=answer>{{German}}"}])
     source = Path(__file__).with_name("b1_topic_examples.txt")
+    level = "B1"
     for line in source.read_text(encoding="utf-8").splitlines():
+        if line.startswith("# "):
+            level = line[2:].strip()
+            continue
+        if not start <= level <= through:
+            continue
         topic, situation, german, english = line.split("|")
         deck.add_note(genanki.Note(model=model, guid=genanki.guid_for("b1-topic", topic, situation),
             fields=[html.escape(v) for v in (topic, situation, german, english)],
-            tags=["B1", "Examples::" + topic.replace(" ", "_")]))
+            tags=[level, "Examples::" + topic.replace(" ", "_")]))
 
 
 def export(entries, images, include_grammar=False):

@@ -17,7 +17,7 @@ from google.protobuf.descriptor_pb2 import FileDescriptorProto, FieldDescriptorP
 from google.protobuf.descriptor_pool import DescriptorPool
 from google.protobuf.message_factory import GetMessageClass
 
-from app import add_b1_examples, add_grammar, read_deck, save_completed_deck
+from app import add_b1_examples, add_grammar, add_topic_examples, read_deck, save_completed_deck
 from pronounce import english_ipa, german_ipa
 
 LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
@@ -135,6 +135,9 @@ def fold(text):
 
 def uses_headword(sentence, german, forms=""):
     """Check for the headword in a sentence, allowing inflection, compounds and separated prefixes."""
+    alternatives = [part for part in re.sub(r"\([^)]*\)", " ", german).split(",") if part.strip()]
+    if len(alternatives) > 1:
+        return any(uses_headword(sentence, part, forms) for part in alternatives)
     tokens = re.findall(r"\w+", fold(sentence))
     heads = [w for w in re.findall(r"\w+", fold(re.sub(r"\([^)]*\)", " ", german))) if w not in FUNCTION_WORDS]
     if not heads:
@@ -375,7 +378,8 @@ class CardIllustrator:
         return payload
 
 
-def enhance(data, groups, level, model, progress, cache_path, attached=None, auto_pictures=False):
+def enhance(data, groups, level, model, progress, cache_path, attached=None, auto_pictures=False,
+            grammar_from="A1"):
     deck = genanki.Deck(1947851500 + LEVELS.index(level), f"German {level} Enhanced")
     vocab = model_for_vocab()
     total = sum(len(rows) for rows in groups.values())
@@ -392,7 +396,9 @@ def enhance(data, groups, level, model, progress, cache_path, attached=None, aut
         if level == "B1":
             add_b1_examples(deck)
         else:
-            add_grammar(deck, through=level)
+            add_grammar(deck, through=level, start=grammar_from)
+            if level > "B1":
+                add_topic_examples(deck, through=level, start=grammar_from)
         if level in ("C1", "C2"):
             prompt = (f"Create 24 distinct German grammar exercises appropriate for CEFR {level}. "
                       "Return JSON with Cards array. Each object has Topic, Prompt (one concrete "

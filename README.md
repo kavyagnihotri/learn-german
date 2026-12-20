@@ -37,6 +37,12 @@ python build_deck.py data/B1_Wortliste_DTZ_Goethe.apkg B1
 
 Add `--sample 20` for a quick trial, or `--extra data/B1_extra_words.json` to include words missing from the source deck.
 
+The B2 deck leaves out words from the B1 deck, fixes known mistakes in its source list, and contains only B2 grammar and topics:
+
+```
+python build_deck.py data/B2_German_Vokab.apkg B2 --corrections data/B2_corrections.json --exclude data/B1_Wortliste_DTZ_Goethe.apkg --exclude data/B1_extra_words.json --grammar-from B2
+```
+
 ### Word lists and manual field mapping
 
 Paste one English word or phrase per line, upload a UTF-8 text file, or upload an Anki package and choose the field with the English vocabulary. For pictures, upload matching image files such as `apple.jpg` for “apple”. For an Anki package, select one note type and preview its text fields. Choose the English headword, then map other fields to German, IPA, examples, or verb labels. Choose FrontNotes or BackNotes to display extra text under its original label, or Skip to omit it. Mapped values take priority over generated text. Each source note with a headword produces a separate card. Embedded media and HTML formatting are omitted during text import. Upload pictures separately.
