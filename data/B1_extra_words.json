@@ -1,0 +1,18 @@
+[
+  {
+    "full_d": "abbiegen, biegt ab, bog ab, ist abgebogen",
+    "base_d": "abbiegen",
+    "base_e": "to turn (off), to make a turn",
+    "s1": "An der nächsten Kreuzung müssen Sie links abbiegen.",
+    "s1e": "You have to turn left at the next junction."
+  },
+  {
+    "full_d": "abnehmen, nimmt ab, nahm ab, hat abgenommen",
+    "base_d": "abnehmen",
+    "base_e": "to lose weight, to take off, to answer (the phone)",
+    "s1": "Ich habe in drei Monaten fünf Kilo abgenommen.",
+    "s1e": "I have lost five kilos in three months.",
+    "s2": "Es klingelt. Kannst du bitte den Hörer abnehmen?",
+    "s2e": "The phone is ringing. Can you please pick it up?"
+  }
+]

@@ -23,7 +23,19 @@ Choose **Enhance a word deck**, upload an Anki package and click **Build enhance
 
 Under **Add pictures (optional)**, select PNG, JPEG or WebP files. Name a file after a headword for automatic matching, or choose its note in the dropdown. Check the sense when several notes share a word. The picture is embedded on both faces.
 
-Each source note produces a vocabulary card with a cleaned English cue, German form, IPA, usage guidance and at least two bilingual examples. Embedded recordings and local images are carried over. The model generates the language content, including sense corrections and fixed expressions. Review its output for accuracy. Grammar through the selected level is drawn from the A1–B2 bank, including 24 fixed B2 exercises. C1 and C2 also receive a generated set of 24 target-level exercises, with provisional level assignments. Completed responses are cached under `~/.german-vocabulary` on the generation PC so the same build can resume. Download the finished package and import it into Anki.
+Each source note produces two cards, English to German and German to English, with the picture on both sides. When the source deck states the headword, article, forms, translation or example sentences, those are copied and the model cannot change them. The model writes a German and an English description, two further examples and any fixed preposition. Each text is checked for the headword, the right language and repeated sentences, then proofread by a second model call and retried when it fails. Words that still fail are listed in the build log as "Check this card". Review the output for accuracy.
+
+IPA comes from eSpeak NG. `german_ipa.tsv.gz` holds Wiktionary transcriptions (CC BY-SA, collected by WikiPron) and replaces eSpeak's result when the two clearly disagree; those entries have no stress marks.
+
+A B1 deck also contains the sentences in `grammar_examples.txt` (A1 to B1) and `b1_topic_examples.txt`, in both directions. Other levels use the exercises in `grammar_cards.txt`, and from B2 also the sentences in `grammar_examples.txt`. C1 and C2 also receive a generated set of 24 exercises. Completed responses are cached under `~/.german-vocabulary` on the generation PC so the same build can resume.
+
+To build from the command line and verify that every source word is present:
+
+```
+python build_deck.py data/B1_Wortliste_DTZ_Goethe.apkg B1
+```
+
+Add `--sample 20` for a quick trial, or `--extra data/B1_extra_words.json` to include words missing from the source deck.
 
 ### Word lists and manual field mapping
 
@@ -33,7 +45,7 @@ Click **Generate deck**, then download the package. Each card prompts in English
 
 Copy the downloaded .apkg to your Mac and open it with Anki, or choose **File → Import** in Anki. Only the generation PC needs Python and Ollama.
 
-Run the tests with the virtual environment's Python using `python -m unittest test_app`.
+Run the tests with the virtual environment's Python using `python -m unittest test_app test_enhance`.
 
 ## Grammar coverage
 

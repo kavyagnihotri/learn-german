@@ -119,13 +119,19 @@ def add_grammar_examples(deck):
     model = genanki.Model(1947851471, "German grammar examples",
         fields=[{"name": name} for name in ("Pattern", "German", "English", "Explanation")],
         templates=[{"name": "Example", "qfmt": "<b>{{Pattern}}</b><p>{{German}}</p>",
-                    "afmt": "{{FrontSide}}<hr id=answer>{{English}}<p>{{Explanation}}</p>"}])
+                    "afmt": "{{FrontSide}}<hr id=answer>{{English}}<p>{{Explanation}}</p>"},
+                   {"name": "Produce German", "qfmt": "<b>{{Pattern}}</b><p>{{English}}</p>",
+                    "afmt": "{{FrontSide}}<hr id=answer>{{German}}<p>{{Explanation}}</p>"}])
     source = Path(__file__).with_name("grammar_examples.txt")
+    level = "B1"
     for line in source.read_text(encoding="utf-8").splitlines():
+        if line.startswith("# "):
+            level = line[2:].strip()
+            continue
         pattern, german, english, explanation = line.split("|")
         deck.add_note(genanki.Note(model=model, guid=genanki.guid_for("grammar-example", pattern),
             fields=[html.escape(v) for v in (pattern, german, english, explanation)],
-            tags=["B1", "Grammar::Examples"]))
+            tags=[level, "Grammar::Examples"]))
 
 
 def add_b1_examples(deck):
@@ -134,7 +140,9 @@ def add_b1_examples(deck):
     model = genanki.Model(1947851472, "German everyday examples",
         fields=[{"name": name} for name in ("Topic", "Situation", "German", "English")],
         templates=[{"name": "Example", "qfmt": "<b>{{Situation}}</b><p>{{German}}</p>",
-                    "afmt": "{{FrontSide}}<hr id=answer>{{English}}"}])
+                    "afmt": "{{FrontSide}}<hr id=answer>{{English}}"},
+                   {"name": "Produce German", "qfmt": "<b>{{Situation}}</b><p>{{English}}</p>",
+                    "afmt": "{{FrontSide}}<hr id=answer>{{German}}"}])
     source = Path(__file__).with_name("b1_topic_examples.txt")
     for line in source.read_text(encoding="utf-8").splitlines():
         topic, situation, german, english = line.split("|")
