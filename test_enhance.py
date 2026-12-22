@@ -11,6 +11,8 @@ from pronounce import german_ipa
 
 class EnhanceTests(unittest.TestCase):
     def setUp(self):
+        import enhance
+        self.real_proofread = enhance.proofread
         patcher = patch("enhance.proofread", return_value=set())
         self.proofread = patcher.start()
         self.addCleanup(patcher.stop)
@@ -195,6 +197,16 @@ class EnhanceTests(unittest.TestCase):
         rows = [("1", {"Front": "der Geist(-er)", "Back": "the ghost"}), ("2", {"Front": "aus-stellen", "Back": "to exhibit"})]
         self.assertEqual(german_side(rows), "Front")
         self.assertEqual([source_facts(f, "Front")["German"] for _, f in rows], ["der Geist", "ausstellen"])
+
+    def test_proofreading_survives_broken_replies(self):
+        proofread = self.real_proofread
+        good = ({"Verdicts": [{"Problem": "", "Correct": True}, {"Problem": "case", "Correct": False}]}, "k")
+        broken = json.JSONDecodeError("Unterminated string", "{", 1)
+        with patch("enhance.ask", side_effect=[broken, good]) as ask:
+            self.assertEqual(proofread(["a", "b"], "test", None), {1})
+        self.assertEqual(ask.call_count, 2)
+        with patch("enhance.ask", side_effect=broken):
+            self.assertEqual(proofread(["a", "b"], "test", None), {0, 1})
 
     def test_mixed_script_gloss(self):
         for gloss, english in (("asylum، پناهندگی", "asylum"), ("واضح (clear)", "clear"),

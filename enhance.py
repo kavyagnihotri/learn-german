@@ -223,8 +223,15 @@ def proofread(texts, model, cache):
         "items": {"type": "object", "required": ["Problem", "Correct"],
                   "properties": {"Problem": {"type": "string"}, "Correct": {"type": "boolean"}}}}}}
     prompt = PROOFREAD + "\n".join(f"{i}. {text}" for i, text in enumerate(texts, 1))
-    verdicts = ask(model, prompt, cache, schema, temperature=0)[0]["Verdicts"]
-    return {i for i, verdict in enumerate(verdicts) if not verdict["Correct"]}
+    for attempt in range(ATTEMPTS):
+        try:
+            verdicts = ask(model, prompt, cache, schema, attempt, temperature=0.2 * attempt)[0]["Verdicts"]
+            if len(verdicts) == len(texts) and all(isinstance(v.get("Correct"), bool) for v in verdicts):
+                return {i for i, verdict in enumerate(verdicts) if not verdict["Correct"]}
+        except (json.JSONDecodeError, KeyError, TypeError, AttributeError):
+            pass
+    # Without a usable verdict the texts count as unchecked, which flags the card for review.
+    return set(range(len(texts)))
 
 
 def enrich(facts, context, level, model, cache):
@@ -355,9 +362,15 @@ class CardIllustrator:
                   "or action illustrating the sense, or an empty string for abstract or grammatical "
                   "items without a clear visual cue. Include no labels or written text. Vocabulary: "
                   + json.dumps(sense, ensure_ascii=False))
-        plan, key = ask(model, prompt, cache)
-        if not isinstance(plan, dict) or not isinstance(plan.get("Scene"), str):
-            raise ValueError("Invalid illustration description. Retry this build.")
+        for attempt in range(ATTEMPTS):
+            try:
+                plan, key = ask(model, prompt, cache, attempt=attempt)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(plan, dict) and isinstance(plan.get("Scene"), str):
+                break
+        else:
+            return None
         save(cache, key, plan)
         scene = plan["Scene"].strip()
         if not scene:
